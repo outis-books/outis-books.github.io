@@ -43,8 +43,8 @@ label.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:
 label.opt input{margin-top:6px;accent-color:var(--acc)}
 input[type=text],textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;margin-top:6px}
 textarea{min-height:80px;resize:vertical}
-button{width:100%;margin-top:22px;padding:15px;border:0;border-radius:14px;background:var(--acc);color:#fff;font:inherit;font-weight:800;font-size:17px;cursor:pointer}
-#done{display:none;margin-top:14px;padding:14px;border-radius:12px;background:var(--soft);font-size:15px;white-space:pre-wrap}
+.btn,button{display:block;text-align:center;text-decoration:none;box-sizing:border-box;width:100%;margin-top:22px;padding:15px;border:0;border-radius:14px;background:var(--acc);color:#fff;font:inherit;font-weight:800;font-size:17px;cursor:pointer}
+#pc{display:none;margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--soft);font-size:15px;white-space:pre-wrap}
 footer{text-align:center;font-size:13px;color:var(--sub);margin-top:28px}
 </style>
 </head>
@@ -135,7 +135,8 @@ footer{text-align:center;font-size:13px;color:var(--sub);margin-top:28px}
     <textarea id="dt" placeholder="예: 다음 주 화·목 오후, 동네 카페"></textarea>
   </fieldset>
 
-  <button type="button" id="go">문자로 답장 보내기</button>
+  <a id="go" class="btn" href="sms:01025480769">문자로 답장 보내기</a>
+  <div id="pc"></div>
   <p class="note">문자 창이 열리지 않으면 이 링크를 받으신 카카오톡 창에 답해 주셔도 됩니다.</p>
 </section>
 
@@ -145,17 +146,25 @@ footer{text-align:center;font-size:13px;color:var(--sub);margin-top:28px}
 <script>
 var PHONE='01025480769';
 function pick(n){var e=document.querySelector('input[name='+n+']:checked');return e?e.value:'-';}
-document.getElementById('go').onclick=function(){
-  var t='[인터뷰 답장]\n'+
-    '성함: '+(document.getElementById('nm').value.trim()||'-')+'\n'+
-    '인터뷰: '+pick('iv')+'\n'+
-    '사진: '+pick('ph')+'\n'+
-    '이름: '+pick('na')+'\n'+
-    '녹음: '+pick('rc')+'\n'+
-    '편한 날: '+(document.getElementById('dt').value.trim()||'-');
-  var sep=/iPhone|iPad|iPod/i.test(navigator.userAgent)?'&':'?';
-  location.href='sms:'+PHONE+sep+'body='+encodeURIComponent(t);
-};
+function msg(){return '[인터뷰 답장]\n'+
+  '성함: '+(document.getElementById('nm').value.trim()||'-')+'\n'+
+  '인터뷰: '+pick('iv')+'\n'+
+  '사진: '+pick('ph')+'\n'+
+  '이름: '+pick('na')+'\n'+
+  '녹음: '+pick('rc')+'\n'+
+  '편한 날: '+(document.getElementById('dt').value.trim()||'-');}
+var mobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+var ios=/iPhone|iPad|iPod/i.test(navigator.userAgent);
+var go=document.getElementById('go');
+function upd(){go.href='sms:'+PHONE+(ios?'&':'?')+'body='+encodeURIComponent(msg());}
+document.getElementById('agree').addEventListener('input',upd);
+document.getElementById('agree').addEventListener('change',upd);
+upd();
+go.addEventListener('click',function(e){
+  upd();
+  if(!mobile){e.preventDefault();var b=document.getElementById('pc');b.style.display='block';
+    b.textContent='문자 보내기는 휴대폰에서만 열립니다. 휴대폰으로 이 링크를 열어 눌러 주세요.\n\n'+msg();}
+});
 </script>
 </body>
 </html>
