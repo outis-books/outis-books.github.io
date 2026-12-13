@@ -15,12 +15,11 @@ body{background:var(--bg);color:var(--ink);font-family:"Noto Sans KR","Malgun Go
 .wrap{max-width:560px;margin:0 auto;padding:0 18px 56px}
 .hero{position:relative;overflow:hidden;isolation:isolate;color:#fffaf3;text-align:center;padding:96px 22px 78px;text-shadow:0 1px 10px rgba(0,0,0,.55);border-radius:0 0 28px 28px;margin:0 -18px 30px}
 .hero .tag{display:inline-block;font-size:13px;letter-spacing:.18em;border:1px solid rgba(255,250,243,.6);padding:4px 14px;border-radius:99px;margin-bottom:22px}
-.hero::before{content:"";position:absolute;inset:-12px;background:url(interview-hero.jpg) center 55%/cover;filter:blur(4px);z-index:-2}
+.hero::before{content:"";position:absolute;inset:-6px;background:url(interview-hero.jpg) center 55%/cover;filter:blur(1.5px);z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,40,20,.30) 0%,rgba(30,40,20,.10) 55%,rgba(30,40,20,.35) 100%);z-index:-1}
-.hero h1{font-size:44px;font-weight:900;letter-spacing:-.02em;line-height:1.2}
-.hero p{margin-top:16px;font-size:17px;opacity:.95}
-.hero .by{margin-top:14px;font-size:14px}
-.hero p,.hero .by{display:table;margin-left:auto;margin-right:auto;background:rgba(25,35,18,.45);padding:6px 16px;border-radius:12px}
+.hero h1{font-size:48px;font-weight:900;letter-spacing:-.02em;line-height:1.2}
+.hero p{margin-top:18px;font-size:21px;color:#ffe39a;font-weight:700;line-height:1.55}
+.hero .by{position:absolute;left:0;right:0;bottom:16px;font-size:12px;color:#ffd6c2}
 section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 22px;margin-bottom:16px}
 h2{font-size:19px;font-weight:800;color:var(--acc);margin-bottom:12px}
 h2 small{font-size:13px;color:var(--sub);font-weight:500;margin-left:6px}
@@ -54,7 +53,7 @@ footer{text-align:center;font-size:13px;color:var(--sub);margin-top:28px}
 
 <header class="hero">
   <h1>뵙고 싶습니다</h1>
-  <p>한길을 걸어오신<br>대표님의 이야기를 듣고 싶습니다.</p>
+  <p>자신만의 길을 걸어오신<br>대표님의 이야기를 듣고 싶습니다.</p>
   <div class="by">이서윤의 문장연구소 대표 이서윤 드림</div>
 </header>
 
