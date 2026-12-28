@@ -6,7 +6,7 @@
 <meta property="og:title" content="우티스의 북살롱 · 해운대 초대장">
 <meta property="og:description" content="매월 마지막 주 월요일 저녁 6시, 해운대에서 책을 함께 읽습니다">
 <meta property="og:url" content="https://outis-books.github.io/haeundae/">
-<meta property="og:image" content="https://outis-books.github.io/haeundae/og.png">
+<meta property="og:image" content="https://outis-books.github.io/haeundae/og-sea.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <title>우티스의 북살롱 · 해운대 초대장</title>
@@ -16,16 +16,16 @@
 <style>
 /* 한 장짜리 초대 카드: 폰 화면 폭에 맞춘 세로 편지 한 통 */
 :root {
-  --paper: #F7E4D6;
-  --paper2: #F3DCE0;
-  --paper3: #F8EBCF;
+  --paper: #DCEAF0;
+  --paper2: #CFE1EA;
+  --paper3: #F1F3E8;
   --card: #FFFCF8;
   --ink: #1F2A3D;
   --ink-soft: #4A5466;
-  --plum: #6E3655;
-  --line: #EAD7CB;
+  --plum: #1F4E72;
+  --line: #CBDCE4;
   --leaf1: #E79AA6; --leaf2: #F3C6CC; --leaf3: #D9788A;
-  --h1c: #A9472A; --h2c: #2F6B57; --h3c: #8A6414; --h4c: #6E3655; --h5c: #34557A;
+  --h1c: #1F4E72; --h2c: #2F6B57; --h3c: #8A6414; --h4c: #1F4E72; --h5c: #34557A;
   --serif: "Gowun Batang", "Nanum Myeongjo", "Batang", serif;
   --sans: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
 }
@@ -132,40 +132,26 @@ section:nth-of-type(3) .more { border-color: var(--h3c); color: var(--h3c); }
   .letter { padding: 84px 20px 110px; } h1 { font-size: 26px; }
   .leaves .top { width: 210px; height: 105px; } .leaves .bottom { width: 230px; height: 107px; }
 }
+.cover { position: relative; margin: 0 -28px; height: 390px; background: linear-gradient(#1F4E72, #3E7FA3 78%); text-align: center; color: #fff; overflow: hidden; }
+.cover svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cover .ct { position: relative; padding: 62px 20px 0; }
+.cover .eyebrow { color: #FFE3A8; } .cover h1 { color: #fff; margin: 12px 0 10px; }
+.cover p { margin: 0; font-size: 17px; color: #fff; }
+.letter { padding-top: 0; padding-bottom: 64px; }
+@media (max-width: 380px) { .letter { padding-top: 0; padding-bottom: 56px; } .cover { margin: 0 -20px; } }
 </style>
 
 </head><body>
 <main class="letter">
-  <div class="leaves" aria-hidden="true">
-    <svg width="0" height="0" style="position:absolute">
-      <defs>
-        <g id="maple"><circle cx="50" cy="27" r="19" transform="rotate(0 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(72 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(144 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(216 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(288 50 50)"/><circle cx="50" cy="50" r="9" fill="#F6DC8C"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(36 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(108 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(180 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(252 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(324 50 50)"/></g>
-        <g id="ginkgo"><circle cx="50" cy="27" r="19" transform="rotate(0 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(72 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(144 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(216 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(288 50 50)"/><circle cx="50" cy="50" r="9" fill="#F6DC8C"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(36 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(108 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(180 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(252 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(324 50 50)"/></g>
-      </defs>
+  <header class="cover">
+    <svg viewBox="0 0 540 390" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle cx="270" cy="308" r="58" fill="#F7C873"/>
+      <path transform="translate(70 70) scale(1)" d="M0 0 Q10 -12 20 0 Q30 -12 40 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path transform="translate(118 100) scale(0.6)" d="M0 0 Q10 -12 20 0 Q30 -12 40 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path transform="translate(430 84) scale(0.8)" d="M0 0 Q10 -12 20 0 Q30 -12 40 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0 306 q22.5 -10 45 0 t45 0 q22.5 -10 45 0 t45 0 q22.5 -10 45 0 t45 0 q22.5 -10 45 0 t45 0 q22.5 -10 45 0 t45 0 q22.5 -10 45 0 t45 0 V2000 H0 Z" fill="#4E8FB0"/><path d="M0 332 q27 -12 54 0 t54 0 q27 -12 54 0 t54 0 q27 -12 54 0 t54 0 q27 -12 54 0 t54 0 q27 -12 54 0 t54 0 V2000 H0 Z" fill="#2F6F94"/><path d="M0 360 q33.75 -7 67.5 0 t67.5 0 q33.75 -7 67.5 0 t67.5 0 q33.75 -7 67.5 0 t67.5 0 q33.75 -7 67.5 0 t67.5 0 V2000 H0 Z" fill="#F3E3C3"/>
     </svg>
-    <svg class="top" viewBox="0 0 260 130">
-      <use href="#maple" class="l1" transform="translate(178 6) rotate(18 50 50) scale(.72)"/>
-      <use href="#maple" class="l3" transform="translate(130 46) rotate(-24 50 50) scale(.42)"/>
-      <use href="#ginkgo" class="l2" transform="translate(214 70) rotate(-40 50 50) scale(.38)"/>
-      <use href="#maple" class="l2 soft" transform="translate(96 4) rotate(40 50 50) scale(.3)"/>
-    </svg>
-    <svg class="left" viewBox="0 0 90 80">
-      <use href="#ginkgo" class="l2 soft" transform="translate(10 8) rotate(28 50 50) scale(.5)"/>
-    </svg>
-    <svg class="bottom" viewBox="0 0 280 130">
-      <use href="#maple" class="l3" transform="translate(8 56) rotate(-16 50 50) scale(.66)"/>
-      <use href="#maple" class="l1" transform="translate(82 74) rotate(30 50 50) scale(.46)"/>
-      <use href="#ginkgo" class="l2" transform="translate(140 84) rotate(22 50 50) scale(.36)"/>
-      <use href="#maple" class="l2 soft" transform="translate(190 96) rotate(-38 50 50) scale(.26)"/>
-    </svg>
-    <svg class="br" viewBox="0 0 80 80">
-      <use href="#maple" class="l1 soft" transform="translate(20 20) rotate(12 50 50) scale(.45)"/>
-    </svg>
-  </div>
-  <header class="head">
-    <div class="eyebrow">이웃을 초대합니다</div>
-    <h1>읽고 쓰는 자리,<br>함께</h1>
-    <div class="rule"></div>
+    <div class="ct"><div class="eyebrow">이웃을 초대합니다</div>
+    <h1>해운대에서 만나는<br>우티스의 북살롱</h1>
+    <p>매월 마지막 주 월요일 저녁 6시</p></div>
   </header>
 
   <div class="greet">
