@@ -3,14 +3,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="이서윤 · 우티스">
 <meta property="og:title" content="우티스 북살롱 초대장">
-<meta property="og:description" content="읽고 쓰는 자리, 다시 함께 · 책 읽기와 글쓰기를 꾸준히 이어 가고 싶은 40·50대 여성">
-<meta property="og:url" content="https://outis-books.github.io/invite/">
-<meta property="og:image" content="https://outis-books.github.io/invite/og-2027.png">
+<meta property="og:description" content="함께 읽을 회원을 모십니다 · 책을 읽고 짧은 글을 쓰는 독서모임">
+<meta property="og:url" content="https://outis-books.github.io/join/">
+<meta property="og:image" content="https://outis-books.github.io/join/og-member.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <title>우티스 북살롱 초대장</title>
-<style>*{box-sizing:border-box;}</style><meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>*{box-sizing:border-box;}</style><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
@@ -24,8 +23,8 @@
   --ink-soft: #4A5466;
   --plum: #6E3655;
   --line: #EAD7CB;
-  --leaf1: #C8373F; --leaf2: #DE6A66; --leaf3: #A92A36;
-  --h1c: #A9472A; --h2c: #2F6B57; --h3c: #8A6414; --h4c: #6E3655;
+  --leaf1: #E79AA6; --leaf2: #F3C6CC; --leaf3: #D9788A;
+  --h1c: #A9472A; --h2c: #2F6B57; --h3c: #8A6414; --h4c: #6E3655; --h5c: #34557A;
   --serif: "Gowun Batang", "Nanum Myeongjo", "Batang", serif;
   --sans: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
 }
@@ -35,7 +34,7 @@
     --card: #1E2530; --ink: #E9ECE6; --ink-soft: #B5BCC6;
     --plum: #D9A3C0; --line: #333D4B; color-scheme: dark;
     --leaf1: #C8683F; --leaf2: #C99A45; --leaf3: #A65050;
-    --h1c: #EE9C7E; --h2c: #8FCBB3; --h3c: #E4C277; --h4c: #D9A3C0;
+    --h1c: #EE9C7E; --h2c: #8FCBB3; --h3c: #E4C277; --h4c: #D9A3C0; --h5c: #9DB9DE;
   }
 }
 :root[data-theme="dark"] {
@@ -43,7 +42,7 @@
   --card: #1E2530; --ink: #E9ECE6; --ink-soft: #B5BCC6;
   --plum: #D9A3C0; --line: #333D4B; color-scheme: dark;
   --leaf1: #C8683F; --leaf2: #C99A45; --leaf3: #A65050;
-  --h1c: #EE9C7E; --h2c: #8FCBB3; --h3c: #E4C277; --h4c: #D9A3C0;
+  --h1c: #EE9C7E; --h2c: #8FCBB3; --h3c: #E4C277; --h4c: #D9A3C0; --h5c: #9DB9DE;
 }
 body {
   background: var(--paper);
@@ -79,6 +78,7 @@ section:nth-of-type(1) h2 { color: var(--h1c); border-color: var(--h1c); }
 section:nth-of-type(2) h2 { color: var(--h2c); border-color: var(--h2c); }
 section:nth-of-type(3) h2 { color: var(--h3c); border-color: var(--h3c); }
 section:nth-of-type(4) h2 { color: var(--h4c); border-color: var(--h4c); }
+section:nth-of-type(5) h2 { color: var(--h5c); border-color: var(--h5c); }
 h1 {
   font-family: var(--serif); font-weight: 700; font-size: 30px; line-height: 1.45;
   margin: 0; text-wrap: balance;
@@ -117,6 +117,14 @@ dd { margin: 0; color: var(--ink-soft); }
   align-self: center; margin-top: 4px; padding: 12px 36px; border-radius: 4px;
   background: var(--plum); color: var(--card); font-weight: 700; text-decoration: none;
 }
+.strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.strip img { width: calc((100% - 48px) / 5); aspect-ratio: 2 / 3; object-fit: cover; border-radius: 3px; box-shadow: 0 4px 10px rgba(60, 40, 30, .18); }
+.more {
+  align-self: flex-start; padding: 10px 20px; border: 1.5px solid var(--h4c); border-radius: 4px;
+  color: var(--h4c); font-weight: 700; text-decoration: none; font-size: 16px;
+}
+.more:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+section:nth-of-type(3) .more { border-color: var(--h3c); color: var(--h3c); }
 .code { color: var(--ink); letter-spacing: .08em; font-variant-numeric: tabular-nums; }
 .apply:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 @media (max-width: 380px) {
@@ -130,8 +138,8 @@ dd { margin: 0; color: var(--ink-soft); }
   <div class="leaves" aria-hidden="true">
     <svg width="0" height="0" style="position:absolute">
       <defs>
-        <g id="maple"><path d="M58 66 Q90 62 98 90 Q68 98 58 66Z" fill="#4F7F5E"/><path d="M40 68 Q10 66 3 92 Q34 98 40 68Z" fill="#6A9873"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(0 50 48)"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(72 50 48)"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(144 50 48)"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(216 50 48)"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(288 50 48)"/><circle cx="50" cy="48" r="11" fill="#F6D26B"/><circle cx="50" cy="48" r="5" fill="#E0A93A"/></g>
-        <g id="ginkgo"><path d="M58 66 Q90 62 98 90 Q68 98 58 66Z" fill="#4F7F5E"/><path d="M40 68 Q10 66 3 92 Q34 98 40 68Z" fill="#6A9873"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(0 50 48)"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(72 50 48)"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(144 50 48)"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(216 50 48)"/><ellipse cx="50" cy="27" rx="21" ry="20" transform="rotate(288 50 48)"/><circle cx="50" cy="48" r="11" fill="#F6D26B"/><circle cx="50" cy="48" r="5" fill="#E0A93A"/></g>
+        <g id="maple"><circle cx="50" cy="27" r="19" transform="rotate(0 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(72 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(144 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(216 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(288 50 50)"/><circle cx="50" cy="50" r="9" fill="#F6DC8C"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(36 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(108 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(180 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(252 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(324 50 50)"/></g>
+        <g id="ginkgo"><circle cx="50" cy="27" r="19" transform="rotate(0 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(72 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(144 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(216 50 50)"/><circle cx="50" cy="27" r="19" transform="rotate(288 50 50)"/><circle cx="50" cy="50" r="9" fill="#F6DC8C"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(36 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(108 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(180 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(252 50 50)"/><circle cx="50" cy="37" r="2.6" fill="#C9973E" transform="rotate(324 50 50)"/></g>
       </defs>
     </svg>
     <svg class="top" viewBox="0 0 260 130">
@@ -147,30 +155,29 @@ dd { margin: 0; color: var(--ink-soft); }
       <use href="#maple" class="l3" transform="translate(8 56) rotate(-16 50 50) scale(.66)"/>
       <use href="#maple" class="l1" transform="translate(82 74) rotate(30 50 50) scale(.46)"/>
       <use href="#ginkgo" class="l2" transform="translate(140 84) rotate(22 50 50) scale(.36)"/>
+      <use href="#maple" class="l2 soft" transform="translate(190 96) rotate(-38 50 50) scale(.26)"/>
     </svg>
     <svg class="br" viewBox="0 0 80 80">
       <use href="#maple" class="l1 soft" transform="translate(20 20) rotate(12 50 50) scale(.45)"/>
     </svg>
   </div>
   <header class="head">
-    <div class="eyebrow">귀한 분을 초대합니다</div>
-    <h1>읽고 쓰는 자리,<br>다시 함께</h1>
+    <div class="eyebrow">우티스 북살롱</div>
+    <h1>함께 읽을<br>회원을 모십니다</h1>
     <div class="rule"></div>
   </header>
 
   <div class="greet">
-    <p>2027년 새해 복 많이 받으십시오. 모두 건강히 지내고 계신지요.</p>
-    <p>그동안 직장인 독서모임 세 곳에서 함께 책을 읽어 주신 회원님들께 인사드립니다.</p>
-    <p>세 모임을 이제 하나로 모으려 합니다. 직장인 모임이라는 울타리를 걷고, 책을 읽고 글을 쓰고 싶은 분이라면 누구나 오실 수 있는 북클럽으로 새로 엽니다.</p>
-    <p>가장 먼저 회원님들께 이 소식을 전합니다. 새 자리에서도 함께해 주시면 고맙겠습니다.</p>
+    <p>2027년 새해 복 많이 받으십시오.</p>
+    <p>우티스 북살롱은 책을 읽고 짧은 글을 쓰는 독서모임입니다. 2022년에 시작해 지금까지 50권을 함께 읽었습니다.</p>
+    <p>올해는 책을 좀 읽어야겠다고 마음먹으셨다면, 저희와 함께 시작하셔도 좋습니다.</p>
   </div>
 
   <section>
-    <h2>이렇게 달라집니다</h2>
+    <h2>이렇게 함께합니다</h2>
     <ul>
-      <li>흩어져 있던 세 모임이 한 모임이 됩니다.</li>
-      <li>직장인이 아니어도 함께하실 수 있습니다.</li>
-      <li>책을 읽고 나서 짧은 글을 써 보는 시간을 더합니다.</li>
+      <li>한 권을 정해 같이 읽고 이야기를 나눕니다.</li>
+      <li>책을 읽고 나서 짧은 글을 써 봅니다.</li>
     </ul>
   </section>
 
@@ -179,8 +186,16 @@ dd { margin: 0; color: var(--ink-soft); }
     <ul>
       <li>책 읽기와 글쓰기를 꾸준히 이어 가고 싶은 40·50대 여성</li>
       <li>혼자서는 자꾸 미뤄져 함께 읽을 동무가 필요한 분</li>
-      <li>기존 세 모임의 회원님, 그리고 그분들이 아끼는 지인</li>
     </ul>
+  </section>
+
+  <section>
+    <h2>함께 읽은 책</h2>
+    <div class="strip" aria-hidden="true">
+      <img src="../books/covers/06.jpg" alt=""><img src="../books/covers/12.jpg" alt=""><img src="../books/covers/30.jpg" alt=""><img src="../books/covers/37.jpg" alt=""><img src="../books/covers/46.jpg" alt=""><img src="../books/covers/47.jpg" alt=""><img src="../books/covers/49.jpg" alt=""><img src="../books/covers/50.jpg" alt=""><img src="../books/covers/48.jpg" alt="">
+    </div>
+    <p class="host">『그리스인 조르바』『파친코』『어린 왕자』『스토너』『사피엔스』『침묵의 봄』『질문하는 독서의 힘』『책 읽어주는 남자』『코스모스』까지, 2022년부터 2026년까지 읽은 50권을 서가에 모아 두었습니다.</p>
+    <a class="more" href="https://outis-books.github.io/books/">함께 읽은 책 50권 보기</a>
   </section>
 
   <section>
@@ -204,7 +219,6 @@ dd { margin: 0; color: var(--ink-soft); }
     <p class="note">휴대폰 카메라로 비추면 「우티스의 북살롱」 밴드 가입 창이 열립니다.</p>
     <a class="apply" id="apply" href="https://band.us/n/a4a0b9sesbL8m">밴드로 신청하기</a>
     <p class="note">초대 코드 <strong class="code">ZX5-GC1-CV</strong></p>
-    <p class="note">기존 회원님은 이 단톡방에 한 줄 남겨 주셔도 됩니다.</p>
     <p class="sign">우티스 북살롱 이서윤 드림</p>
   </footer>
 </main>
