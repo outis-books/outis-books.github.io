@@ -117,8 +117,8 @@ dd { margin: 0; color: var(--ink-soft); }
   align-self: center; margin-top: 4px; padding: 12px 36px; border-radius: 4px;
   background: var(--plum); color: var(--card); font-weight: 700; text-decoration: none;
 }
-.strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
-.strip img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 3px; box-shadow: 0 4px 10px rgba(60, 40, 30, .18); }
+.strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.strip img { width: calc((100% - 36px) / 4); aspect-ratio: 2 / 3; object-fit: cover; border-radius: 3px; box-shadow: 0 4px 10px rgba(60, 40, 30, .18); }
 .more {
   align-self: flex-start; padding: 10px 20px; border: 1.5px solid var(--h4c); border-radius: 4px;
   color: var(--h4c); font-weight: 700; text-decoration: none; font-size: 16px;
@@ -169,7 +169,7 @@ section:nth-of-type(3) .more { border-color: var(--h3c); color: var(--h3c); }
 
   <div class="greet">
     <p>올해 달력도 어느덧 한두 장 남았습니다. 한 해가 이렇게 가는구나 싶어 아쉬운 마음이 큽니다.</p>
-    <p>우티스 북살롱은 2022년부터 직장인들이 모여 책을 읽어 온 독서모임입니다. 지금까지 46권을 함께 읽었습니다.</p>
+    <p>우티스 북살롱은 2022년부터 직장인들이 모여 책을 읽어 온 독서모임입니다. 지금까지 48권을 함께 읽었습니다.</p>
     <p>이제 직장인 모임이라는 울타리를 걷고, 책을 읽고 글을 쓰고 싶은 분이라면 누구나 오실 수 있는 자리로 새로 엽니다.</p>
   </div>
 
@@ -192,10 +192,10 @@ section:nth-of-type(3) .more { border-color: var(--h3c); color: var(--h3c); }
   <section>
     <h2>함께 읽은 책</h2>
     <div class="strip" aria-hidden="true">
-      <img src="../books/covers/06.jpg" alt=""><img src="../books/covers/12.jpg" alt=""><img src="../books/covers/30.jpg" alt=""><img src="../books/covers/37.jpg" alt=""><img src="../books/covers/46.jpg" alt="">
+      <img src="../books/covers/06.jpg" alt=""><img src="../books/covers/12.jpg" alt=""><img src="../books/covers/30.jpg" alt=""><img src="../books/covers/37.jpg" alt=""><img src="../books/covers/46.jpg" alt=""><img src="../books/covers/47.jpg" alt=""><img src="../books/covers/48.jpg" alt="">
     </div>
-    <p class="host">『그리스인 조르바』『파친코』『어린 왕자』『스토너』『사피엔스』까지, 2022년부터 2026년까지 읽은 46권을 서가에 모아 두었습니다.</p>
-    <a class="more" href="https://outis-books.github.io/books/">함께 읽은 책 46권 보기</a>
+    <p class="host">『그리스인 조르바』『파친코』『어린 왕자』『스토너』『사피엔스』『침묵의 봄』『코스모스』까지, 2022년부터 2026년까지 읽은 48권을 서가에 모아 두었습니다.</p>
+    <a class="more" href="https://outis-books.github.io/books/">함께 읽은 책 48권 보기</a>
   </section>
 
   <section>
